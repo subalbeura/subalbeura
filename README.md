@@ -14,6 +14,8 @@ I'm a power systems researcher in The Hague. I work on keeping electricity grids
 
 **[agc-hinf-fdi-filter](https://github.com/subalbeura/agc-hinf-fdi-filter)**: spotting false data attacks on the automatic control that keeps grid frequency steady, using a 7-state filter in Python.
 
+**[rl-agc-qlearning](https://github.com/subalbeura/rl-agc-qlearning)**: can a model-free Q-learning agent learn to control grid frequency? One agent per area of a two-area system, compared with conventional integral control.
+
 ## Background
 
 - Postdoc, TU Delft (2025–2026)
