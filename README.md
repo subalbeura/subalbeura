@@ -16,6 +16,8 @@ I'm a power systems researcher in The Hague. I work on keeping electricity grids
 
 **[rl-agc-qlearning](https://github.com/subalbeura/rl-agc-qlearning)**: can a model-free Q-learning agent learn to control grid frequency? One agent per area of a two-area system, compared with conventional integral control.
 
+**[kalman-agc-filter](https://github.com/subalbeura/kalman-agc-filter)**: a Kalman filter for multi-area frequency control that estimates unknown loads and flags attacks on the measurements, tested on a four-area ring.
+
 ## Background
 
 - Postdoc, TU Delft (2025–2026)
